@@ -1,0 +1,504 @@
+{
+  "Anhui province": {
+    "2019": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.06735679,
+          "alpha": 1.91339629,
+          "T": 52.0,
+          "S2_0": 999992.631,
+          "S3_0": 1000.01619
+        },
+        "second": {
+          "beta0": 0.00137875,
+          "alpha": 8.7344777,
+          "T": 19.5578097
+        }
+      }
+    },
+    "2020": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.08922506,
+          "alpha": 2.37710063,
+          "T": 52.0,
+          "S2_0": 999946.805,
+          "S3_0": 1000.22097
+        },
+        "second": {
+          "beta0": 0.0010864,
+          "alpha": 27.9105968,
+          "T": 19.4746335
+        }
+      }
+    },
+    "2021": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.07957942,
+          "alpha": 2.73859408,
+          "T": 52.0,
+          "S2_0": 994724.553,
+          "S3_0": 1010.94695
+        },
+        "second": {
+          "beta0": 0.00112587,
+          "alpha": 13.1124064,
+          "T": 21.5588706
+        }
+      }
+    },
+    "2022": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.10373946,
+          "alpha": 2.82090104,
+          "T": 52.0,
+          "S2_0": 999992.23,
+          "S3_0": 1000.03409
+        },
+        "second": {
+          "beta0": 0.00103521,
+          "alpha": 36.0,
+          "T": 30.5002027
+        }
+      }
+    },
+    "2023": {
+      "source": "reconstructed_from_fig3_and_supplementary_fig4",
+      "segments": {
+        "first": {
+          "beta0": 0.12644188913473203,
+          "alpha": 1.7336763138456648,
+          "T": 52,
+          "S2_0": 808589.5399453935,
+          "S3_0": 1427.6066974157227
+        },
+        "second": {
+          "beta0": 0.0016516628725811535,
+          "alpha": 12.079017830099714,
+          "T": 21.34058673460725
+        }
+      }
+    }
+  },
+  "Anqing": {
+    "2019": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04969387,
+          "alpha": -6.16263183,
+          "T": 52.0,
+          "S2_0": 1973.04261,
+          "S3_0": 1085.49364
+        }
+      }
+    },
+    "2020": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.06843987,
+          "alpha": 1.50284854,
+          "T": 52.0,
+          "S2_0": 9996.71845,
+          "S3_0": 1005.27022
+        }
+      }
+    },
+    "2021": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.02736286,
+          "alpha": 5.9408039,
+          "T": 52.0,
+          "S2_0": 98598.4898,
+          "S3_0": 1044.65897
+        },
+        "second": {
+          "beta0": 0.00040781,
+          "alpha": 30.0155376,
+          "T": 19.4832378
+        }
+      }
+    },
+    "2022": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.0455456,
+          "alpha": 6.90653709,
+          "T": 52.0,
+          "S2_0": 95078.4825,
+          "S3_0": 1013.30528
+        },
+        "second": {
+          "beta0": 0.00046065,
+          "alpha": 33.3848828,
+          "T": 47.0287579
+        }
+      }
+    },
+    "2023": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04056761,
+          "alpha": 5.20893095,
+          "T": 52.0,
+          "S2_0": 99999.9846,
+          "S3_0": 1023.87757
+        },
+        "second": {
+          "beta0": 0.00026098,
+          "alpha": 0.38475039,
+          "T": 28.1736025
+        }
+      }
+    }
+  },
+  "Chuzhou": {
+    "2019": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.02733338,
+          "alpha": 0.53417658,
+          "T": 52.0,
+          "S2_0": 95148.086,
+          "S3_0": 1015.10005
+        },
+        "second": {
+          "beta0": 0.0003999,
+          "alpha": 3.8183e-08,
+          "T": 16.228378
+        }
+      }
+    },
+    "2020": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.06523331,
+          "alpha": 0.30889898,
+          "T": 52.0,
+          "S2_0": 24071.2102,
+          "S3_0": 1000.00359
+        },
+        "second": {
+          "beta0": 0.00158243,
+          "alpha": 3.70714502,
+          "T": 28.8981297
+        }
+      }
+    },
+    "2021": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04036488,
+          "alpha": 2.52736946,
+          "T": 52.0,
+          "S2_0": 99661.7758,
+          "S3_0": 2059.56547
+        },
+        "second": {
+          "beta0": 0.00052059,
+          "alpha": 3.7682e-11,
+          "T": 26.724766
+        }
+      }
+    },
+    "2022": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04909742,
+          "alpha": 2.50037412,
+          "T": 52.0,
+          "S2_0": 99997.3297,
+          "S3_0": 1162.14748
+        },
+        "second": {
+          "beta0": 0.00052227,
+          "alpha": 5.05760104,
+          "T": 30.1328054
+        }
+      }
+    },
+    "2023": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.054189,
+          "alpha": 1.82851023,
+          "T": 52.0,
+          "S2_0": 83365.1191,
+          "S3_0": 1805.36619
+        },
+        "second": {
+          "beta0": 0.00079438,
+          "alpha": 1.0487e-09,
+          "T": 26.5293793
+        }
+      }
+    }
+  },
+  "Hefei": {
+    "2019": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.02337087,
+          "alpha": -1.31375605,
+          "T": 52.0,
+          "S2_0": 99857.7758,
+          "S3_0": 3070.51386
+        },
+        "second": {
+          "beta0": 0.00068468,
+          "alpha": 9.0951e-08,
+          "T": 27.9265066
+        }
+      }
+    },
+    "2020": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.0397692,
+          "alpha": 0.06272548,
+          "T": 52.0,
+          "S2_0": 99916.5462,
+          "S3_0": 1265.45507
+        },
+        "second": {
+          "beta0": 0.00054749,
+          "alpha": 1.4068e-08,
+          "T": 27.6582914
+        }
+      }
+    },
+    "2021": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04127804,
+          "alpha": 2.4956416,
+          "T": 52.0,
+          "S2_0": 99997.6347,
+          "S3_0": 1038.05308
+        },
+        "second": {
+          "beta0": 0.00074241,
+          "alpha": 3.1225e-08,
+          "T": 26.6530348
+        }
+      }
+    },
+    "2022": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.0589534,
+          "alpha": 2.68256102,
+          "T": 52.0,
+          "S2_0": 99369.662,
+          "S3_0": 2897.75945
+        },
+        "second": {
+          "beta0": 0.00089283,
+          "alpha": 31.4676072,
+          "T": 46.2919482
+        }
+      }
+    },
+    "2023": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.07959682,
+          "alpha": 1.82419883,
+          "T": 52.0,
+          "S2_0": 95880.0138,
+          "S3_0": 1334.425
+        },
+        "second": {
+          "beta0": 0.00109823,
+          "alpha": 36.0,
+          "T": 51.1454165
+        }
+      }
+    }
+  },
+  "Lu'an": {
+    "2019": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.05704925,
+          "alpha": -1.72481307,
+          "T": 52.0,
+          "S2_0": 3002.59471,
+          "S3_0": 3244.25431
+        },
+        "second": {
+          "beta0": 0.00457837,
+          "alpha": 8.733e-08,
+          "T": 25.9528286
+        }
+      }
+    },
+    "2020": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.029377,
+          "alpha": 2.24674947,
+          "T": 52.0,
+          "S2_0": 99997.7418,
+          "S3_0": 1058.42544
+        },
+        "second": {
+          "beta0": 0.00052863,
+          "alpha": 33.5432767,
+          "T": 20.791623
+        }
+      }
+    },
+    "2021": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.03289248,
+          "alpha": -1.24774744,
+          "T": 52.0,
+          "S2_0": 9998.82486,
+          "S3_0": 9923.74889
+        },
+        "second": {
+          "beta0": 0.00124503,
+          "alpha": 6.9997e-08,
+          "T": 26.9045087
+        }
+      }
+    },
+    "2022": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.03220283,
+          "alpha": 3.50122863,
+          "T": 52.0,
+          "S2_0": 99844.1422,
+          "S3_0": 1000.57004
+        },
+        "second": {
+          "beta0": 0.00038042,
+          "alpha": 4.103e-07,
+          "T": 25.6809976
+        }
+      }
+    },
+    "2023": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.05148039,
+          "alpha": 4.51237979,
+          "T": 52.0,
+          "S2_0": 94969.4873,
+          "S3_0": 1459.51041
+        },
+        "second": {
+          "beta0": 0.00062619,
+          "alpha": 1.0642e-09,
+          "T": 26.3318572
+        }
+      }
+    }
+  },
+  "Ma'anshan": {
+    "2019": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.0196008,
+          "alpha": -5.12358624,
+          "T": 52.0,
+          "S2_0": 1003.48237,
+          "S3_0": 1540.51856
+        }
+      }
+    },
+    "2020": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04294792,
+          "alpha": -3.19631986,
+          "T": 52.0,
+          "S2_0": 1003.58746,
+          "S3_0": 3004.18879
+        }
+      }
+    },
+    "2021": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.03351801,
+          "alpha": -1.06995815,
+          "T": 52.0,
+          "S2_0": 4014.67332,
+          "S3_0": 8287.91375
+        },
+        "second": {
+          "beta0": 0.00077307,
+          "alpha": 1.8751e-07,
+          "T": 28.1049232
+        }
+      }
+    },
+    "2022": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.06676331,
+          "alpha": 4.21459993,
+          "T": 52.0,
+          "S2_0": 9518.95446,
+          "S3_0": 934.900863
+        },
+        "second": {
+          "beta0": 0.00072828,
+          "alpha": 32.0896242,
+          "T": 15.8574484
+        }
+      }
+    },
+    "2023": {
+      "source": "archived_notebook_fit_report",
+      "segments": {
+        "first": {
+          "beta0": 0.04605393,
+          "alpha": -1.91081458,
+          "T": 52.0,
+          "S2_0": 9999.73013,
+          "S3_0": 1762.2138
+        },
+        "second": {
+          "beta0": 0.00058491,
+          "alpha": 1.8801e-11,
+          "T": 16.7554691
+        }
+      }
+    }
+  }
+}
